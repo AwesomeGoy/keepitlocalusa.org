@@ -175,3 +175,10 @@ tbody th { font-weight: 600; }
 .filters-two { grid-template-columns: 2fr 1fr; }
 @media (max-width: 720px) { .filters-two { grid-template-columns: 1fr; } }
 [hidden] { display: none !important; }
+
+/* Fix: brand link color was overriding button text (dark blue on black). Keep button text high-contrast in every state. */
+.brand-kil a.btn-primary, .brand-kil a.btn-primary:link, .brand-kil a.btn-primary:visited,
+.brand-kil a.btn-primary:hover, .brand-kil a.btn-primary:focus, .brand-kil a.btn-primary:active,
+button.btn-primary { color: #fff; }
+.brand-kil a.btn-ghost, .brand-kil a.btn-ghost:link, .brand-kil a.btn-ghost:visited { color: var(--ink); }
+.brand-kil a.btn-ghost:hover, .brand-kil a.btn-ghost:focus, .brand-kil a.btn-ghost:active { color: #fff; }

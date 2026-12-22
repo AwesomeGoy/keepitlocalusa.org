@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keep It Local USA: Companies with U.S.-based customer support</title>
+  <meta name="description" content="A sourced directory of telecom, banking, software and retail companies that say their customer support is U.S.-based, plus the public-records job tracker.">
+  <link rel="canonical" href="https://keepitlocalusa.org/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <meta property="og:title" content="Keep It Local USA: Companies with U.S.-based customer support">
+  <meta property="og:description" content="A sourced directory of telecom, banking, software and retail companies that say their customer support is U.S.-based, plus the public-records job tracker.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keepitlocalusa.org/">
+  <meta property="og:site_name" content="Keep It Local USA">
+  <meta property="og:image" content="https://keepitlocalusa.org/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Keep It Local USA: Companies with U.S.-based support across telecom, banking, software and customer support.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keep It Local USA: Companies with U.S.-based customer support">
+  <meta name="twitter:description" content="A sourced directory of telecom, banking, software and retail companies that say their customer support is U.S.-based, plus the public-records job tracker.">
+  <meta name="twitter:image" content="https://keepitlocalusa.org/og-image.png">
+  <meta name="twitter:image:alt" content="Keep It Local USA: Companies with U.S.-based support across telecom, banking, software and customer support.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Keep It Local USA",
+    "url": "https://keepitlocalusa.org/",
+    "description": "A sourced directory of telecom, banking, software and retail companies that say their customer support is U.S.-based, plus the public-records job tracker.",
+    "image": "https://keepitlocalusa.org/og-image.png",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Keep It Local USA",
+      "email": "hello@azbotsmith.com"
+    }
+  }
+  </script>
+</head>
+<body class="brand-kil">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="index.html" aria-label="Keep It Local USA home">Keep It Local <span>USA</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="#switch" aria-current="page">U.S.-Based Support</a></li>
+          <li><a href="scan.html">Origin Check</a></li>
+          <li><a href="#tracker">The Tracker</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="kicker">Keep your money where the jobs are.</p>
+        <h1 id="hero-title">Want a real person in America<br>when you call for help?</h1>
+        <p class="lede">Here are telecom, banking, software and retail companies whose own websites say their customer support is based in the U.S. Every listing links to the source, so you can check it yourself.</p>
+        <p class="hero-actions">
+          <a class="btn btn-primary" href="#switch">Browse U.S.-based support</a>
+          <a class="btn btn-ghost" href="#tracker">See the job tracker</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="switch" class="section section-alt" aria-labelledby="switch-title">
+      <div class="wrap">
+        <h2 id="switch-title">Switch Your Money</h2>
+        <p class="section-intro">Companies whose own websites say their customer support is based in the U.S. Each listing links to the provider's statement and says exactly which support channel it covers. These are directory listings, not endorsements or financial advice.</p>
+        <div class="field field-inline">
+          <label for="alt-category">Category</label>
+          <select id="alt-category"><option value="">All categories</option></select>
+        </div>
+        <p id="alt-count" class="result-count" aria-live="polite"></p>
+        <ul id="alt-list" class="alt-grid" data-group="category" data-heading="h4"></ul>
+      </div>
+    </section>
+
+    <section id="tracker" class="section" aria-labelledby="tracker-title">
+      <div class="wrap">
+        <h2 id="tracker-title">The Tracker</h2>
+        <p class="section-intro">Scorecards for companies with U.S. layoffs, WARN notices, visa filings and overseas moves on the public record. Open a card to see each source.</p>
+        <form class="filters" role="search" aria-label="Filter companies" onsubmit="return false">
+          <div class="field">
+            <label for="q">Search companies</label>
+            <input id="q" type="search" placeholder="e.g. Kroger" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="industry">Industry</label>
+            <select id="industry"><option value="">All industries</option></select>
+          </div>
+          <div class="field">
+            <label for="flag">Record type</label>
+            <select id="flag"><option value="">Any record type</option></select>
+          </div>
+        </form>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <ul id="company-list" class="card-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fair-title">
+      <div class="wrap narrow">
+        <h2 id="fair-title">How we keep it fair</h2>
+        <ul class="ticks">
+          <li><strong>Primary sources only.</strong> State WARN notices, DOL disclosure files and releases, SEC filings, and the company's own announcements.</li>
+          <li><strong>The record speaks for itself.</strong> We quote filings as written. A layoff and an overseas move at the same company are shown as separate facts unless a record links them.</li>
+          <li><strong>Announced is not done.</strong> Plans, such as a promised return of customer service to the U.S., are labelled as announced until a record shows they happened.</li>
+          <li><strong>Support location, not product origin.</strong> A U.S.-based support listing says where a company's support team is, not where its products are made.</li>
+          <li><strong>Wrong? Tell us.</strong> Send a correction with a source and we'll check it.</li>
+        </ul>
+        <p><a href="methodology.html">Read the full methodology →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-head">
+      <h2 id="detail-title"></h2>
+      <button type="button" class="close" id="detail-close" aria-label="Close">×</button>
+    </div>
+    <div id="detail-body"></div>
+  </dialog>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Keep It Local USA is a project by Donovan Williams, Mesa, Arizona.</p>
+      <p><a href="methodology.html">Methodology</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20correction">Request a correction</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20suggestion">Suggest a company</a></p>
+      <p class="small">Nothing on this site is legal or financial advice. Listings describe what each provider says about its own support; follow each link to read the original.</p>
+    </div>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>

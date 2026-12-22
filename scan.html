@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Origin Check: Barcodes and Labels Explained | Keep It Local USA</title>
+  <meta name="description" content="Decode a barcode's GS1 licensing office, learn what 'Made in USA' and 'Made in [Country]' labels mean, and find companies with U.S.-based support.">
+  <link rel="canonical" href="https://keepitlocalusa.org/scan.html">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <meta property="og:title" content="Origin Check: Barcodes and Labels Explained | Keep It Local USA">
+  <meta property="og:description" content="Decode a barcode&#x27;s GS1 licensing office, learn what &#x27;Made in USA&#x27; and &#x27;Made in [Country]&#x27; labels mean, and find companies with U.S.-based support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keepitlocalusa.org/scan.html">
+  <meta property="og:site_name" content="Keep It Local USA">
+  <meta property="og:image" content="https://keepitlocalusa.org/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Keep It Local USA Origin Check: what a barcode and a label really tell you about where a product was made.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Origin Check: Barcodes and Labels Explained | Keep It Local USA">
+  <meta name="twitter:description" content="Decode a barcode&#x27;s GS1 licensing office, learn what &#x27;Made in USA&#x27; and &#x27;Made in [Country]&#x27; labels mean, and find companies with U.S.-based support.">
+  <meta name="twitter:image" content="https://keepitlocalusa.org/og-image.png">
+  <meta name="twitter:image:alt" content="Keep It Local USA Origin Check: what a barcode and a label really tell you about where a product was made.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Origin Check: Barcodes and Labels Explained | Keep It Local USA",
+    "url": "https://keepitlocalusa.org/scan.html",
+    "description": "Decode a barcode's GS1 licensing office, learn what 'Made in USA' and 'Made in [Country]' labels mean, and find companies with U.S.-based support.",
+    "image": "https://keepitlocalusa.org/og-image.png",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Keep It Local USA",
+      "email": "hello@azbotsmith.com"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Keep It Local USA",
+      "url": "https://keepitlocalusa.org/"
+    }
+  }
+  </script>
+</head>
+<body class="brand-kil">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="index.html" aria-label="Keep It Local USA home">Keep It Local <span>USA</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html#switch">U.S.-Based Support</a></li>
+          <li><a href="scan.html" aria-current="page">Origin Check</a></li>
+          <li><a href="index.html#tracker">The Tracker</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="kicker">Honest origin &amp; label check</p>
+        <h1 id="hero-title">Where was it really made?<br>Read the label, not the barcode.</h1>
+        <p class="lede">A barcode tells you who licensed the number. The printed label is what tells you where a product was made. This page explains both, using GS1, FTC and U.S. Customs rules.</p>
+      </div>
+    </section>
+
+    <section id="barcode" class="section" aria-labelledby="barcode-title">
+      <div class="wrap narrow">
+        <h2 id="barcode-title">1. UPC / EAN prefix reality check</h2>
+        <p class="section-intro">Type the digits printed under the barcode (8, 12, 13 or 14 digits) to see which GS1 office licensed that block of numbers.</p>
+        <form id="scan-form" class="scan-form" role="search" aria-label="Look up a barcode prefix">
+          <div class="field">
+            <label for="upc">Barcode number</label>
+            <input id="upc" name="upc" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="e.g. 012345678905" aria-describedby="upc-hint">
+            <p id="upc-hint" class="small">Spaces and hyphens are ignored. Nothing you type or scan leaves your device.</p>
+          </div>
+          <div class="scan-actions">
+            <button type="submit" class="btn btn-primary">Check prefix</button>
+            <button type="button" class="btn btn-ghost" id="scan-camera" hidden>Scan with camera</button>
+          </div>
+          <p id="camera-note" class="small" aria-live="polite"></p>
+          <video id="scan-video" class="scan-video" hidden muted playsinline aria-label="Camera preview for barcode scanning"></video>
+        </form>
+        <div id="scan-result" class="scan-result" aria-live="polite"></div>
+        <p class="notice"><strong>A barcode prefix only shows where the brand licensed the barcode block, not where the item was manufactured.</strong> GS1: "GS1 Prefixes do not identify the country of origin for a given product." <a href="https://www.gs1.org/prefixes" rel="noopener" target="_blank">GS1 Company Prefix list<span class="visually-hidden"> (opens in new tab)</span></a></p>
+      </div>
+    </section>
+
+    <section id="labels" class="section section-alt" aria-labelledby="labels-title">
+      <div class="wrap">
+        <h2 id="labels-title">2. Package label decoder</h2>
+        <p class="section-intro">What common origin labels mean under FTC and U.S. Customs rules.</p>
+        <div class="label-grid">
+          <article class="label-card">
+            <h3>"Made in USA"</h3>
+            <p>An unqualified U.S.-origin claim. The FTC's standard is that the product is <strong>"all or virtually all"</strong> made in the U.S., and the Made in USA Labeling Rule (16 C.F.R. Part 323) applies it to product labels.</p>
+            <p class="small"><a href="https://www.ftc.gov/business-guidance/resources/complying-made-usa-standard" rel="noopener" target="_blank">FTC: Complying with the Made in USA Standard<span class="visually-hidden"> (opens in new tab)</span></a> · <a href="https://www.ftc.gov/made-in-usa-rule" rel="noopener" target="_blank">FTC: Made in USA Rule<span class="visually-hidden"> (opens in new tab)</span></a></p>
+          </article>
+          <article class="label-card">
+            <h3>"Assembled in USA" and other qualified claims</h3>
+            <p>A qualified claim describes the extent or type of U.S. content or processing, and signals the product isn't entirely of U.S. origin. Examples the FTC gives include "Made in USA of U.S. and imported parts" and "Assembled in U.S.A." Read the qualifier: it tells you which part or process happened in the U.S.</p>
+            <p class="small"><a href="https://www.ftc.gov/business-guidance/resources/complying-made-usa-standard" rel="noopener" target="_blank">FTC: Qualified Claims<span class="visually-hidden"> (opens in new tab)</span></a></p>
+          </article>
+          <article class="label-card">
+            <h3>"Made in [Country]"</h3>
+            <p>Imported goods generally must be marked with their country of origin so the U.S. buyer knows where the article was made. U.S. Customs says "Made in" is required when another place name on the item could mislead buyers; otherwise the country name alone can be enough. "Assembled in [Country]" may be used when that is where the article was finally assembled.</p>
+            <p class="small"><a href="https://www.cbp.gov/trade/rulings/informed-compliance-publications/marking-country-origin-us-imports" rel="noopener" target="_blank">CBP: Marking of Country of Origin on U.S. Imports<span class="visually-hidden"> (opens in new tab)</span></a></p>
+          </article>
+          <article class="label-card">
+            <h3>"Distributed by [U.S. City]"</h3>
+            <p>Names the distributor and its address, not the factory. The FTC says it is not likely to treat a company's U.S. address listed on a package in a non-prominent way as a Made in USA claim. Look elsewhere on the package for the country-of-origin marking.</p>
+            <p class="small"><a href="https://www.ftc.gov/business-guidance/resources/complying-made-usa-standard" rel="noopener" target="_blank">FTC: Brand names and trademarks<span class="visually-hidden"> (opens in new tab)</span></a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alternatives" class="section" aria-labelledby="alts-title">
+      <div class="wrap">
+        <h2 id="alts-title">3. Find U.S.-based support</h2>
+        <p class="section-intro">Search the Keep It Local USA directory of companies whose own websites say their customer support is based in the U.S. Listings are about support location, not where products are made.</p>
+        <form class="filters filters-two" role="search" aria-label="Search the directory" onsubmit="return false">
+          <div class="field">
+            <label for="alt-q">Search companies</label>
+            <input id="alt-q" type="search" placeholder="e.g. hosting, credit union" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="scan-alt-category">Category</label>
+            <select id="scan-alt-category"><option value="">All categories</option></select>
+          </div>
+        </form>
+        <p id="scan-alt-count" class="result-count" aria-live="polite"></p>
+        <ul id="scan-alt-list" class="alt-grid"></ul>
+        <p class="notice small"><strong>Coming later, honestly:</strong> the directory covers telecom, banking, software and customer support today. If it expands to physical retail goods, we plan to pair verified photos of each product's label with its UPC as a lookup key, rather than guessing origin from barcode prefixes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Keep It Local USA is a project by Donovan Williams, Mesa, Arizona.</p>
+      <p><a href="methodology.html">Methodology</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20correction">Request a correction</a></p>
+      <p class="small">Nothing on this site is legal advice. Follow each link to read the official rule.</p>
+    </div>
+  </footer>
+  <script src="scan.js"></script>
+</body>
+</html>

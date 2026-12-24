@@ -614,7 +614,7 @@
           "value": null,
           "source_locator": "\"At work in India\" section: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\" The page gives no publication date for this statement.",
           "checked_on": "2026-12-24",
-          "review_status": "pending_review",
+          "review_status": "approved",
           "outcome_status": "reported",
           "correction_of": null,
           "id": "jpm-india-corporate-centers",
@@ -634,7 +634,7 @@
           "value": 50000,
           "source_locator": "\"JPMorgan Chase in India\" section: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" Figure is as stated in August 2023, not a current count.",
           "checked_on": "2026-12-24",
-          "review_status": "pending_review",
+          "review_status": "approved",
           "outcome_status": "reported",
           "correction_of": null,
           "id": "jpm-india-employees-2023",
@@ -654,7 +654,7 @@
           "value": 318512,
           "source_locator": "Human Capital, Global workforce: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count (2025 Form 10-K, filed Feb 13, 2026).",
           "checked_on": "2026-12-24",
-          "review_status": "pending_review",
+          "review_status": "approved",
           "outcome_status": "reported",
           "correction_of": null,
           "id": "jpm-global-headcount-2025",
@@ -674,7 +674,7 @@
           "value": 6.6,
           "source_locator": "Item 2. Properties, table \"The Firm owned or leased facilities in the following locations at December 31, 2025\" (in millions, approximate square footage): \"Asia-Pacific, Latin America and Canada India 6.6\" (2025 Form 10-K, filed Feb 13, 2026).",
           "checked_on": "2026-12-24",
-          "review_status": "pending_review",
+          "review_status": "approved",
           "outcome_status": "reported",
           "correction_of": null,
           "id": "jpm-india-premises-2025",
@@ -748,7 +748,7 @@
             "source_url": "https://www.jpmorganchase.com/communities/india",
             "source_locator": "\"At work in India\" section: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\" The page gives no publication date for this statement.",
             "outcome_status": "reported",
-            "review_status": "pending_review",
+            "review_status": "approved",
             "checked_on": "2026-12-24"
           },
           {
@@ -762,7 +762,7 @@
             "source_url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru",
             "source_locator": "\"JPMorgan Chase in India\" section: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" Figure is as stated in August 2023, not a current count.",
             "outcome_status": "reported",
-            "review_status": "pending_review",
+            "review_status": "approved",
             "checked_on": "2026-12-24"
           },
           {
@@ -776,7 +776,7 @@
             "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
             "source_locator": "Human Capital, Global workforce: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count (2025 Form 10-K, filed Feb 13, 2026).",
             "outcome_status": "reported",
-            "review_status": "pending_review",
+            "review_status": "approved",
             "checked_on": "2026-12-24"
           },
           {
@@ -790,7 +790,7 @@
             "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
             "source_locator": "Item 2. Properties, table \"The Firm owned or leased facilities in the following locations at December 31, 2025\" (in millions, approximate square footage): \"Asia-Pacific, Latin America and Canada India 6.6\" (2025 Form 10-K, filed Feb 13, 2026).",
             "outcome_status": "reported",
-            "review_status": "pending_review",
+            "review_status": "approved",
             "checked_on": "2026-12-24"
           }
         ]

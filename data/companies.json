@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-24",
   "kind_values": {
     "sec_restructuring": "SEC filing: restructuring / severance costs",
     "headcount": "Company or parent report: headcount",
@@ -8,7 +8,8 @@
     "federal_action": "Federal agency action",
     "visa_filings": "Visa / labor certification filings (as described by a government source)",
     "layoffs": "U.S. layoffs (as described by a government source)",
-    "service_move": "Customer service location: announced move"
+    "service_move": "Customer service location: announced move",
+    "overseas_operations": "Company report: overseas operations center"
   },
   "companies": [
     {
@@ -581,6 +582,216 @@
             "outcome_status": "announced",
             "review_status": "approved",
             "checked_on": "2026-12-21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jpmorgan-chase",
+      "display_name": "JPMorgan Chase",
+      "ticker": "JPM",
+      "industry": "Banking",
+      "legal_entities": [
+        {
+          "id": "jpmorgan-chase-co",
+          "name": "JPMorgan Chase & Co.",
+          "role": "SEC registrant"
+        }
+      ],
+      "summary_claim_ids": [
+        "jpm-india-corporate-centers",
+        "jpm-india-employees-2023",
+        "jpm-global-headcount-2025"
+      ],
+      "claims": [
+        {
+          "event_date": null,
+          "published_on": null,
+          "period_start": null,
+          "period_end": null,
+          "geography": "India",
+          "unit": null,
+          "value": null,
+          "source_locator": "\"At work in India\" section: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\" The page gives no publication date for this statement.",
+          "checked_on": "2026-12-24",
+          "review_status": "pending_review",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "jpm-india-corporate-centers",
+          "kind": "overseas_operations",
+          "entity_id": "jpmorgan-chase-co",
+          "statement": "JPMorganChase's India page says: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\"",
+          "source_type": "Company website (JPMorganChase India page)",
+          "source_url": "https://www.jpmorganchase.com/communities/india"
+        },
+        {
+          "event_date": "2023-08-08",
+          "published_on": "2023-08-08",
+          "period_start": null,
+          "period_end": null,
+          "geography": "India",
+          "unit": "employees (more than)",
+          "value": 50000,
+          "source_locator": "\"JPMorgan Chase in India\" section: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" Figure is as stated in August 2023, not a current count.",
+          "checked_on": "2026-12-24",
+          "review_status": "pending_review",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "jpm-india-employees-2023",
+          "kind": "headcount",
+          "entity_id": "jpmorgan-chase-co",
+          "statement": "In its Aug 8, 2023 release on new offices in Mumbai and Bengaluru, JPMorgan Chase said: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" This is the figure as of August 2023.",
+          "source_type": "Company press release",
+          "source_url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru"
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-02-13",
+          "period_start": null,
+          "period_end": "2025-12-31",
+          "geography": "Global",
+          "unit": "employees",
+          "value": 318512,
+          "source_locator": "Human Capital, Global workforce: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count (2025 Form 10-K, filed Feb 13, 2026).",
+          "checked_on": "2026-12-24",
+          "review_status": "pending_review",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "jpm-global-headcount-2025",
+          "kind": "headcount",
+          "entity_id": "jpmorgan-chase-co",
+          "statement": "JPMorganChase's 2025 Form 10-K says: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count.",
+          "source_type": "SEC 10-K",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+        },
+        {
+          "event_date": null,
+          "published_on": "2026-02-13",
+          "period_start": null,
+          "period_end": "2025-12-31",
+          "geography": "India",
+          "unit": "million square feet",
+          "value": 6.6,
+          "source_locator": "Item 2. Properties, table \"The Firm owned or leased facilities in the following locations at December 31, 2025\" (in millions, approximate square footage): \"Asia-Pacific, Latin America and Canada India 6.6\" (2025 Form 10-K, filed Feb 13, 2026).",
+          "checked_on": "2026-12-24",
+          "review_status": "pending_review",
+          "outcome_status": "reported",
+          "correction_of": null,
+          "id": "jpm-india-premises-2025",
+          "kind": "overseas_operations",
+          "entity_id": "jpmorgan-chase-co",
+          "statement": "JPMorganChase's 2025 Form 10-K lists India at 6.6 million square feet of facilities the firm owned or leased at December 31, 2025.",
+          "source_type": "SEC 10-K",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+        }
+      ],
+      "company_response": null,
+      "entity_verification": {
+        "legal_name": "JPMorgan Chase & Co.",
+        "legal_name_source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+        "legal_name_source_locator": "Form 10-K cover: \"(Exact name of registrant as specified in its charter)\"",
+        "sec_cik": "0000019617",
+        "sec_cik_sources": [
+          "https://www.sec.gov/files/company_tickers.json",
+          "https://data.sec.gov/submissions/CIK0000019617.json"
+        ],
+        "sec_edgar_name": "JPMORGAN CHASE & CO",
+        "related_entities": [],
+        "match_method": "reviewed_legal_entity_and_sec_cik",
+        "sources_checked": [
+          {
+            "source": "SEC EDGAR company records and Form 10-K cover",
+            "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+            "result": "Legal name and CIK confirmed.",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "source": "JPMorganChase India page",
+            "url": "https://www.jpmorganchase.com/communities/india",
+            "result": "India corporate centers statement reviewed and linked below.",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "source": "JPMorgan Chase newsroom",
+            "url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru",
+            "result": "Aug 8, 2023 release reviewed and linked below.",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "source": "State WARN notices",
+            "result": "State WARN notices: not reviewed in this build. No result here means not searched, not a clean record.",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "source": "U.S. Department of Labor newsroom",
+            "result": "No DOL release specific to this entity reviewed in this build.",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "source": "OSHA and WHD enforcement data",
+            "result": "OSHA inspection and violation data and DOL Wage and Hour Division enforcement data: not reviewed in this build. No result here means not searched, not a clean record.",
+            "checked_on": "2026-12-24"
+          }
+        ],
+        "last_verified": "2026-12-24"
+      },
+      "workplace_records": {
+        "records": [
+          {
+            "id": "wr-jpm-india-corporate-centers",
+            "claim_id": "jpm-india-corporate-centers",
+            "agency_or_source": "JPMorganChase website (Communities: India)",
+            "record_type": "Company web page",
+            "record_date": null,
+            "entity_named_on_record": "JPMorgan Chase & Co.",
+            "summary": "JPMorganChase's India page says: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\"",
+            "source_url": "https://www.jpmorganchase.com/communities/india",
+            "source_locator": "\"At work in India\" section: \"Our corporate centers in Mumbai, Bengaluru and Hyderabad tap into the country's highly skilled workforce to support the firm’s technology and business operations globally.\" The page gives no publication date for this statement.",
+            "outcome_status": "reported",
+            "review_status": "pending_review",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "id": "wr-jpm-india-employees-2023",
+            "claim_id": "jpm-india-employees-2023",
+            "agency_or_source": "JPMorgan Chase newsroom",
+            "record_type": "Company press release",
+            "record_date": "2023-08-08",
+            "entity_named_on_record": "JPMorgan Chase & Co.",
+            "summary": "In its Aug 8, 2023 release on new offices in Mumbai and Bengaluru, JPMorgan Chase said: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" This is the figure as of August 2023.",
+            "source_url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru",
+            "source_locator": "\"JPMorgan Chase in India\" section: \"The firm currently has more than 50,000 employees in India who provide critical technology and business operations support for every division of the firm.\" Figure is as stated in August 2023, not a current count.",
+            "outcome_status": "reported",
+            "review_status": "pending_review",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "id": "wr-jpm-global-headcount-2025",
+            "claim_id": "jpm-global-headcount-2025",
+            "agency_or_source": "SEC EDGAR (JPMorgan Chase annual report)",
+            "record_type": "SEC annual report (10-K)",
+            "record_date": "2026-02-13",
+            "entity_named_on_record": "JPMorgan Chase & Co.",
+            "summary": "JPMorganChase's 2025 Form 10-K says: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count.",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+            "source_locator": "Human Capital, Global workforce: \"As of December 31, 2025, JPMorganChase had 318,512 employees globally.\" The 10-K does not give an India employee count (2025 Form 10-K, filed Feb 13, 2026).",
+            "outcome_status": "reported",
+            "review_status": "pending_review",
+            "checked_on": "2026-12-24"
+          },
+          {
+            "id": "wr-jpm-india-premises-2025",
+            "claim_id": "jpm-india-premises-2025",
+            "agency_or_source": "SEC EDGAR (JPMorgan Chase annual report)",
+            "record_type": "SEC annual report (10-K)",
+            "record_date": "2026-02-13",
+            "entity_named_on_record": "JPMorgan Chase & Co.",
+            "summary": "JPMorganChase's 2025 Form 10-K lists India at 6.6 million square feet of facilities the firm owned or leased at December 31, 2025.",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+            "source_locator": "Item 2. Properties, table \"The Firm owned or leased facilities in the following locations at December 31, 2025\" (in millions, approximate square footage): \"Asia-Pacific, Latin America and Canada India 6.6\" (2025 Form 10-K, filed Feb 13, 2026).",
+            "outcome_status": "reported",
+            "review_status": "pending_review",
+            "checked_on": "2026-12-24"
           }
         ]
       }

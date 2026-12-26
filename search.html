@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Keep It Local USA</title>
+  <meta name="description" content="Search Keep It Local USA in one box: companies with U.S.-based customer support, tracker scorecards, Origin Check, and methodology.">
+  <link rel="canonical" href="https://keepitlocalusa.org/search.html">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./search/search.css">
+  <meta property="og:title" content="Search | Keep It Local USA">
+  <meta property="og:description" content="Search Keep It Local USA in one box: companies with U.S.-based customer support, tracker scorecards, Origin Check, and methodology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keepitlocalusa.org/search.html">
+  <meta property="og:site_name" content="Keep It Local USA">
+  <meta property="og:image" content="https://keepitlocalusa.org/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="brand-kil">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="index.html" aria-label="Keep It Local USA home">Keep It Local <span>USA</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html#switch">U.S.-Based Support</a></li>
+          <li><a href="scan.html">Origin Check</a></li>
+          <li><a href="index.html#tracker">The Tracker</a></li>
+          <li><a href="search.html" aria-current="page">Search</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap srch">
+      <h1>Search</h1>
+      <p class="section-intro">One box for the directory, the tracker, and the pages on this site. Every result links to the listing or section it came from.</p>
+      <noscript><p>Search needs JavaScript. Without it, browse <a href="index.html#switch">U.S.-based support</a>, <a href="index.html#tracker">The Tracker</a>, <a href="scan.html">Origin Check</a>, or <a href="methodology.html">Methodology</a>.</p></noscript>
+
+      <form class="s-form" id="s-form" role="search" action="search.html" method="get">
+        <label for="q" class="s-label">Search by company, industry, support channel, or keyword</label>
+        <div class="s-row">
+          <input type="search" id="q" name="q" autocomplete="off" enterkeyhint="search" placeholder="For example: Kroger, hosting, or WARN" aria-describedby="s-help">
+          <button type="submit" class="btn btn-primary s-go">Search</button>
+          <button type="button" class="btn btn-ghost s-clear" id="s-clear" hidden>Clear</button>
+        </div>
+        <p class="s-help" id="s-help">All words in the box must match. The search runs in your browser; nothing you type is sent to a server.</p>
+      </form>
+
+      <div class="s-examples">
+        <span class="s-ex-label" id="s-ex-label">Try:</span>
+        <ul aria-labelledby="s-ex-label" id="s-ex-list">
+          <li><button type="button" data-q="Kroger">Kroger</button></li>
+          <li><button type="button" data-q="hosting">hosting</button></li>
+          <li><button type="button" data-q="credit union">credit union</button></li>
+          <li><button type="button" data-q="WARN">WARN</button></li>
+        </ul>
+      </div>
+
+      <div class="s-controls">
+        <div class="s-pills" role="group" aria-label="Filter by category" id="s-pills"></div>
+        <div class="s-sort">
+          <label for="s-sort">Sort</label>
+          <select id="s-sort"><option value="relevance">Relevance</option><option value="az">A–Z</option></select>
+        </div>
+      </div>
+
+      <p class="s-status" id="s-status" role="status" aria-live="polite">Loading the records…</p>
+
+      <section aria-labelledby="s-results-h">
+        <h2 id="s-results-h" class="sr-only">Results</h2>
+        <ol class="s-results" id="s-results"></ol>
+        <p class="s-more-wrap"><button type="button" class="btn btn-ghost" id="s-more" hidden>Show more results</button></p>
+      </section>
+
+      <section class="s-about" aria-labelledby="s-about-h">
+        <h2 id="s-about-h">What this search covers</h2>
+        <ul id="s-coverage"></ul>
+        <p class="small">Only approved, sourced listings are indexed. A listing describes what a provider says about its own support, or what a public record says about a company. Follow each link to read the original.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Keep It Local USA is a project by Donovan Williams, Mesa, Arizona.</p>
+      <p><a href="methodology.html">Methodology</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20correction">Request a correction</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20suggestion">Suggest a company</a></p>
+      <p class="small">Nothing on this site is legal or financial advice. Listings describe what each provider says about its own support; follow each link to read the original.</p>
+    </div>
+  </footer>
+  <script src="./search/search.js" defer></script>
+</body>
+</html>

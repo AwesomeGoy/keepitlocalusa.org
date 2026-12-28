@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Businesses | Keep It Local USA</title>
+  <meta name="description" content="A free Arizona directory of mobile businesses that come to the customer, from dog grooming and massage to food trucks, coffee carts, and mobile bars.">
+  <link rel="canonical" href="https://keepitlocalusa.org/mobile.html">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <meta property="og:title" content="Mobile Businesses | Keep It Local USA">
+  <meta property="og:description" content="A free Arizona directory of mobile businesses that come to the customer.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keepitlocalusa.org/mobile.html">
+  <meta property="og:site_name" content="Keep It Local USA">
+  <meta property="og:image" content="https://keepitlocalusa.org/og-image.png">
+  <script src="./mobile-name.js"></script>
+</head>
+<body class="brand-kil" data-section-page="mobile">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="index.html" aria-label="Keep It Local USA home">Keep It Local <span>USA</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html#switch">U.S.-Based Support</a></li>
+          <li><a href="scan.html">Origin Check</a></li>
+          <li><a href="index.html#tracker">The Tracker</a></li>
+          <li><a href="mobile.html" aria-current="page" data-section-name>Mobile Businesses</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="kicker">Main Street, not Wall Street</p>
+        <h1 id="hero-title"><span data-section-name>Mobile Businesses</span><br>that come to you.</h1>
+        <p class="lede">A free Arizona directory of businesses that travel to the customer: dog grooming, cigar lounges, massage, detailing, mechanics, barbers, food trucks, coffee carts, mobile bars, notaries, and other services. Listings use the areas each business says it serves.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="states-title">
+      <div class="wrap">
+        <h2 id="states-title">Choose a state</h2>
+        <p class="section-intro">Keep It Local USA is building a 50-state directory of small, independent local businesses. Arizona is open. Other states are coming soon.</p>
+        <div class="field field-inline">
+          <label for="state">State</label>
+          <select id="state"></select>
+        </div>
+        <p id="state-status" class="result-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="dir-title">
+      <div class="wrap">
+        <h2 id="dir-title">Arizona listings</h2>
+        <p class="section-intro">Search by name or keyword, then narrow by category and by the city or area a business says it serves. This directory is free. There is no paid placement.</p>
+        <noscript><p>Search and filters need JavaScript. The listings are stored in <a href="data/mobile-directory.json">the directory data file</a>.</p></noscript>
+        <form class="filters filters-mobile" id="dir-filters" role="search" aria-label="Filter mobile businesses" onsubmit="return false">
+          <div class="field">
+            <label for="q">Search</label>
+            <input id="q" type="search" placeholder="e.g. grooming, Mesa, cigar" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category"><option value="">All categories</option></select>
+          </div>
+          <div class="field">
+            <label for="city">City or service area</label>
+            <select id="city"><option value="">All areas</option></select>
+          </div>
+        </form>
+        <p id="result-count" class="result-count" aria-live="polite">Loading the directory…</p>
+        <ul id="biz-list" class="card-grid"></ul>
+        <p class="small dir-note">Each listing links to the public page we checked and shows the date of that check. Details can change. Confirm hours, prices, and service area with the business. A listing is not an endorsement. We do not label a business as locally owned unless its own page says so.</p>
+        <p class="small">Business owner? <a href="https://azbotsmith.com">AZ Botsmith</a> builds websites and apps. <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20mobile%20directory">Suggest a listing or a correction</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Keep It Local USA is a project by Donovan Williams, Mesa, Arizona.</p>
+      <p><a href="methodology.html">Methodology</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20correction">Request a correction</a> · <a href="mailto:hello@azbotsmith.com?subject=KeepItLocalUSA%20suggestion">Suggest a business</a></p>
+      <p class="small">Nothing on this site is legal or financial advice. Directory listings describe what a business publishes about its own service; follow each link to read the original.</p>
+    </div>
+  </footer>
+  <script src="./mobile.js"></script>
+</body>
+</html>

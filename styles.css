@@ -176,6 +176,16 @@ tbody th { font-weight: 600; }
 @media (max-width: 720px) { .filters-two { grid-template-columns: 1fr; } }
 [hidden] { display: none !important; }
 
+/* Mobile business directory */
+.filters-mobile { grid-template-columns: 2fr 1fr 1fr; }
+@media (max-width: 720px) { .filters-mobile { grid-template-columns: 1fr; } }
+.biz-card h3 { font-size: 24px; }
+.biz-area { margin: 0 0 10px; }
+.biz-contact { font-weight: 600; }
+.biz-status { background: var(--amber-bg); color: var(--amber-ink); padding: 8px 10px; }
+.dir-note { margin-top: 22px; max-width: 760px; }
+.state-soon { border: 2px dashed #999; padding: 18px; background: #fff; }
+
 /* Fix: brand link color was overriding button text (dark blue on black). Keep button text high-contrast in every state. */
 .brand-kil a.btn-primary, .brand-kil a.btn-primary:link, .brand-kil a.btn-primary:visited,
 .brand-kil a.btn-primary:hover, .brand-kil a.btn-primary:focus, .brand-kil a.btn-primary:active,

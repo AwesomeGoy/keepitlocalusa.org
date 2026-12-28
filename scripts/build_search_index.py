@@ -305,17 +305,44 @@ def directory_sites():
             "u": "index.html#switch",
             "ul": "See U.S.-based support listings",
         })
+    mobile_path = ROOT / "data" / "mobile-directory.json"
+    mobile = []
+    section_name = "Mobile Businesses"
+    if mobile_path.exists():
+        directory = json.loads(mobile_path.read_text(encoding="utf-8"))
+        section_name = clean(directory.get("section_name") or section_name)
+        cats = {c["id"]: c["label"] for c in directory.get("categories") or []}
+        for b in directory.get("businesses") or []:
+            if not b.get("id") or not b.get("name") or not b.get("source_url"):
+                continue
+            cat = cats.get(b.get("category"), b.get("category") or "")
+            cities = [clean(c) for c in (b.get("cities") or [])]
+            mobile.append({
+                "d": "mobile",
+                "dl": section_name,
+                "t": clean(b.get("name")),
+                "m": " · ".join(x for x in [cat, clean(b.get("service_area"))] if x),
+                "sn": clip(b.get("description")),
+                "k": clean(" ".join([
+                    b.get("name") or "", cat, b.get("description") or "", b.get("service_area") or "",
+                    " ".join(cities), b.get("phone") or "", b.get("email") or "", b.get("state") or "",
+                ])),
+                "u": "mobile.html#" + b["id"],
+                "ul": "See this listing",
+            })
     pages, sources = page_records("pages", "Pages")
-    records = tracker + support + pages
-    counts = {"tracker": len(tracker), "support": len(support), "pages": len(pages), "all": len(records)}
+    records = tracker + support + mobile + pages
+    counts = {"tracker": len(tracker), "support": len(support), "mobile": len(mobile), "pages": len(pages), "all": len(records)}
     categories = [
         {"id": "tracker", "label": "The Tracker"},
         {"id": "support", "label": "U.S.-Based Support"},
+        {"id": "mobile", "label": section_name},
         {"id": "pages", "label": "Pages"},
     ]
     generated = {
         "tracker": "data/companies.json (approved claims only)",
         "support": "data/alternatives.json (approved listings only)",
+        "mobile": "data/mobile-directory.json",
         "pages": sources,
     }
     return records, counts, categories, generated
